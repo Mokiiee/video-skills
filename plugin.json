@@ -4,6 +4,8 @@
   "displayName": "Video Skills (HyperFrames)",
   "version": "1.0.0",
   "description": "HyperFrames video creation toolchain and workflow skills for making, editing, previewing, and rendering HTML-to-MP4 videos, motion graphics, and promos.",
+  "homepage": "https://github.com/Mokiiee/video-skills",
+  "repository": "https://github.com/Mokiiee/video-skills",
   "suggestedPrompts": [
     "Create a new HyperFrames promo video project and start the Studio preview",
     "Help me reverse-engineer a reference video into an editable HyperFrames project",
