@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "video-skills",
+  "displayName": "Video Skills (HyperFrames)",
+  "version": "1.0.0",
+  "description": "HyperFrames video creation toolchain and workflow skills for making, editing, previewing, and rendering HTML-to-MP4 videos, motion graphics, and promos.",
+  "suggestedPrompts": [
+    "Create a new HyperFrames promo video project and start the Studio preview",
+    "Help me reverse-engineer a reference video into an editable HyperFrames project",
+    "Export my rendered HyperFrames video for WhatsApp with clean compression"
+  ]
+}
